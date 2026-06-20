@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cruz roja</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="css/general.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="../img/CruzRoja.webp" alt="logo">
+            <h1>CRUZ ROJA</h1>
+        </div>
+    </header>
+
+    <!-- navBar-->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">CRUZ ROJA</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#Requisitos"> Requisitos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#centros">centros de donación</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#beneficios">Beneficios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#formulario">fechas y registro</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Dropdown link
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                            <li><a class="dropdown-item" href="#">Action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- navBar-->
+
+    <main>
+        <!-- Carusel-->
+        <section id="inicio">
+            <section id="inicio">
+                <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+
+                        <div class="carousel-item active">
+                            <div class="carousel-texto">
+                                <h2>Dona sangre y salva vidas</h2>
+                                <p>Sé un <strong>héroe</strong>, muchas personas te necesitan</p>
+                                <a href="#formulario" class="btn-donar-sangre">¡Quiero donar sangre!</a>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <img src="img/donacion.jpg" class="d-block w-100" alt="Dona sangre">
+                        </div>
+
+                        <div class="carousel-item">
+                            <img src="img/tabla-sangre.png" class="d-block w-100" alt="Tipos de sangre">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+                </div>
+            </section>
+        </section>
+        <!-- Carusel-->
+
+        <section class="targeta" id="Requisitos">
+            <h2>Requisitos</h2>
+            <ul>
+                <li>Tener entre 18 y 65 años</li>
+                <li>No estar tatuado</li>
+                <li>Estar en buen estado de salud</li>
+                <li>No estar embarazada</li>
+                <li>No tener discapacidad</li>
+            </ul>
+        </section>
+
+        <section class="targeta" id="centros">
+            <h2>Centros de donación</h2>
+            <div class="alert alert-warning alert-dismissible fade show" role="alert">
+                <strong>Salva una vida</strong> Este fin de semanas damos gelatina y un voleto de rifa
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
+            <p>Encuentranos hasta el 20/10/2026 fin de campaña en:</p>
+            <ul>
+                <li>Via quevedo</li>
+                <li>Shopping</li>
+                <li>ESPE</li>
+                <li>Chorrera</li>
+                <li>Cruz Roja/li>
+            </ul>
+        </section>
+
+        <section class="targeta" id="formulario">
+            <h2>Formulario</h2>
+            <form action="#" method="post">
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="edad">Edad:</label>
+                <input type="number" id="edad" name="edad" required>
+
+                <label for="tipo_sangre">Tipo de sangre:</label>
+                <select id="tipo_sangre" name="tipo_sangre" required>
+                    <option value="A+">A+</option>
+                    <option value="A-">A-</option>
+                    <option value="B+">B+</option>
+                    <option value="B-">B-</option>
+                    <option value="AB+">AB+</option>
+                    <option value="AB-">AB-</option>
+                    <option value="O+">O+</option>
+                    <option value="O-">O-</option>
+                </select>
+
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" name="telefono" required>
+
+                <label for="centro-cercano">Centro:</label>
+                <select id="centro-cercano" name="Centro" required>
+                    <option value="Via quevedo">Via quevedo</option>
+                    <option value="Shopping">Shopping</option>
+                    <option value="ESPE">ESPE</option>
+                    <option value="Chorrera">Chorrera</option>
+                    <option value="Cruz Roja">Cruz Roja</option>
+                </select>
+
+                <input type="submit" value="Enviar" class="btn-donar">
+            </form>
+        </section>
+
+
+    </main>
+
+    <footer>
+        <p>© 2023 Cruz Roja. Todos los derechos reservados.</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

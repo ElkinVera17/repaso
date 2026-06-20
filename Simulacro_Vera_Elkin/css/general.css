@@ -1,0 +1,173 @@
+:root{
+    --color-rojo     : #E50914;
+    --color-blanco    : #f2e6e6;
+    --color-grisclaro    : #6d6969;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+html{
+font-size: 16px;
+}
+body{
+    background-color: var(--color-blanco);
+    color: var(--color-grisclaro);
+    font-family: 'Poppins', sans-serif;
+}
+
+.logo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: auto;
+    height: 100px;
+    gap: 10px;
+}
+.logo img{
+    width: 100%;
+    height: 100%;
+}
+
+/* Carusel */
+.carousel-item {
+    height: 300px;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Estilo para el slide de texto */
+.carousel-texto {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: var(--color-rojo);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.carousel-texto h2 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.carousel-texto p {
+    font-size: 1rem;
+    margin-bottom: 15px;
+}
+
+/* Botón Quiero donar sangre */
+.btn-donar-sangre {
+    display: inline-block;
+    background: white;
+    color: var(--color-rojo);
+    padding: 10px 25px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+
+.targeta{
+background-color: var(--color-grisclaro);
+color: #f2e6e6;
+padding: 10px;
+border-radius: 10px;
+margin: 50px 20px;
+}
+
+.targeta h2{
+    color: var(--color-rojo);
+}
+
+.targeta form{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+.btn-donar{
+   display :inline-block;
+   width: 90%;
+   margin: 0 auto;
+   text-align: center;
+   background-color: var(--color-rojo);
+   color: #f2e6e6;
+   padding: 10px;
+   border-radius: 10px;
+   border: none;
+}
+
+.btn-donar :hover{
+    background-color: var(--color-grisclaro);
+    color: var(--color-rojo);
+}
+
+
+
+footer{
+    background-color: var(--color-rojo);
+    color: #f2e6e6;
+    padding: 10px;
+    text-align: center;
+}
+
+
+/* Tablet*/
+@media (min-width: 768px) {
+    .carousel-item {
+        height: 400px;
+    }
+    
+    .carousel-texto h2 {
+        font-size: 2.2rem;
+    }
+    
+    .carousel-texto p {
+        font-size: 1.2rem;
+    }
+    
+    .btn-donar-sangre {
+        padding: 12px 35px;
+        font-size: 1rem;
+    }
+
+    .targeta form{
+        grid-template-columns: 1fr 1fr; 
+    }
+}
+
+/* Compus */
+@media (min-width: 1024px) {
+    .carousel-item {
+        height: 500px;
+    }
+    
+    .carousel-texto h2 {
+        font-size: 3rem;
+    }
+    
+    .carousel-texto p {
+        font-size: 1.4rem;
+    }
+    
+    .btn-donar-sangre {
+        padding: 15px 45px;
+        font-size: 1.1rem;
+    }
+    .targeta form{
+        grid-template-columns: 1fr 1fr 1fr; 
+    }
+}
